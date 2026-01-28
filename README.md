@@ -1,42 +1,51 @@
-Overview
+## SQL-Inventory-Management-Project
 
-This project focuses on designing and analyzing an Inventory Management System to track customers, suppliers, products, and orders. SQL queries were used to extract insights on sales performance, product pricing, and customer activity to support business decision-making.
+This project analyzes inventory and order data using structured SQL queries and relational database design.
 
-Tools Used
+## Inventory Management System (SQL Project)
+## Overview
 
-MySQL
+This project focuses on building and analyzing an Inventory Management System using SQL. It manages customers, suppliers, products, orders, and order details to track stock, sales, and supplier activity. The project extracts meaningful business insights through analytical SQL queries.
 
-SQL Queries
+## Tools Used
 
-Joins & Subqueries
+ MySQL
 
-Aggregate & Window Functions
+SQL
 
-Constraints (PK, FK, CHECK)
+Joins (INNER, LEFT)
 
-Project Workflow
+Subqueries
 
-Database Design: Created relational tables for customers, suppliers, products, orders, and order details.
+Aggregate Functions
 
-Data Integrity: Applied primary keys, foreign keys, and constraints to ensure accurate data.
+Window Functions
 
-Query Development: Used joins, WHERE clauses, subqueries, and window functions for analysis.
+Constraints (PRIMARY KEY, FOREIGN KEY, CHECK)
 
-Analysis & Reporting: Extracted insights on orders, pricing, suppliers, and customer behavior.
+## Project Workflow
 
-Key Insights
+*Database Creation*: Designed a relational database with customers, suppliers, products, orders, and order details tables.
 
-High-Value Customers: Identified customers with the highest total order value.
+*Data Integrity*: Applied primary keys, foreign keys, and constraints to maintain accurate and consistent data.
 
-Top Products: Found products priced above average and frequently ordered items.
+*Query Development*=: Used joins, WHERE clauses, subqueries, and window functions for data analysis.
 
-Supplier Performance: Analyzed suppliers providing actively ordered products.
+*Analysis & Reporting*: Generated reports to evaluate customer orders, product pricing, and supplier performance.
 
-Order Trends: Ranked customers based on total purchase amount.
+## Key Insights
 
-Category Pricing: Calculated total and average product price per category.
+*High-Value Customers*: Identified customers with the highest total order amount.
 
-Author
+*Top Products*: Found products priced above the average product price.
 
-Shubhangi Dhole
-Aspiring Data Analyst | SQL & Data Analytics Learner
+*Supplier Activity*: Listed suppliers whose products were ordered at least once.
+
+*Order Analysis*: Ranked customers based on total order value using window functions.
+
+*Category Pricing*: Calculated total and average product prices by category.
+
+## Author
+
+*Purva Patil*
+Aspiring Data Analyst | SQL & Data Analytics Learne
