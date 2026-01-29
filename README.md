@@ -48,4 +48,5 @@ Constraints (PRIMARY KEY, FOREIGN KEY, CHECK)
 ## Author
 
 *Purva Patil*
-Aspiring Data Analyst | SQL & Data Analytics Learne
+
+Aspiring Data Analyst | SQL & Data Analytics Learner
